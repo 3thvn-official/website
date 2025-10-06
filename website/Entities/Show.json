@@ -1,0 +1,45 @@
+{
+  "name": "Show",
+  "type": "object",
+  "properties": {
+    "venue": {
+      "type": "string",
+      "description": "Venue name"
+    },
+    "city": {
+      "type": "string",
+      "description": "City location"
+    },
+    "state": {
+      "type": "string",
+      "description": "State/province"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Show date"
+    },
+    "time": {
+      "type": "string",
+      "description": "Show time"
+    },
+    "ticket_url": {
+      "type": "string",
+      "description": "Link to buy tickets"
+    },
+    "venue_url": {
+      "type": "string",
+      "description": "Venue website"
+    },
+    "is_sold_out": {
+      "type": "boolean",
+      "description": "Whether show is sold out",
+      "default": false
+    }
+  },
+  "required": [
+    "venue",
+    "city",
+    "date"
+  ]
+}

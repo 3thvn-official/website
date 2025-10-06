@@ -1,0 +1,47 @@
+{
+  "name": "Track",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Song title"
+    },
+    "album": {
+      "type": "string",
+      "description": "Album name"
+    },
+    "release_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Release date"
+    },
+    "duration": {
+      "type": "string",
+      "description": "Track duration (e.g., '3:45')"
+    },
+    "spotify_url": {
+      "type": "string",
+      "description": "Spotify track link"
+    },
+    "apple_music_url": {
+      "type": "string",
+      "description": "Apple Music track link"
+    },
+    "youtube_url": {
+      "type": "string",
+      "description": "YouTube music video link"
+    },
+    "cover_art": {
+      "type": "string",
+      "description": "Album/single cover art URL"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "description": "Whether to feature on homepage",
+      "default": false
+    }
+  },
+  "required": [
+    "title"
+  ]
+}

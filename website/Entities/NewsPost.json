@@ -1,0 +1,36 @@
+{
+  "name": "NewsPost",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "News headline"
+    },
+    "content": {
+      "type": "string",
+      "description": "News article content"
+    },
+    "excerpt": {
+      "type": "string",
+      "description": "Brief preview text"
+    },
+    "featured_image": {
+      "type": "string",
+      "description": "Featured image URL"
+    },
+    "publish_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Publication date"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "description": "Feature on homepage",
+      "default": false
+    }
+  },
+  "required": [
+    "title",
+    "content"
+  ]
+}

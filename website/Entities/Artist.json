@@ -1,0 +1,49 @@
+{
+  "name": "Artist",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Artist stage name"
+    },
+    "bio": {
+      "type": "string",
+      "description": "Artist biography"
+    },
+    "genre": {
+      "type": "string",
+      "description": "Primary music genre"
+    },
+    "hometown": {
+      "type": "string",
+      "description": "Artist's hometown"
+    },
+    "profile_image": {
+      "type": "string",
+      "description": "URL to artist profile photo"
+    },
+    "hero_image": {
+      "type": "string",
+      "description": "URL to hero background image"
+    },
+    "spotify_url": {
+      "type": "string",
+      "description": "Spotify profile link"
+    },
+    "apple_music_url": {
+      "type": "string",
+      "description": "Apple Music profile link"
+    },
+    "instagram_url": {
+      "type": "string",
+      "description": "Instagram profile link"
+    },
+    "youtube_url": {
+      "type": "string",
+      "description": "YouTube channel link"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}
